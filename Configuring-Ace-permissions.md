@@ -1,11 +1,11 @@
 # 1.
 Copy and paste the following into your server.conf
 
-`add_ace group.admin fax allow	                         # allow all commands for FAXES Script admins`
-`add_ace group.moderator fax allow 			 # allow all commands for FAXES Script moderators`
-`add_ace group.moderator fax.cmds deny		         # disallow FAXES Script Perms for moderators`
+> add_ace group.admin fax allow	                         # allow all commands for FAXES Script admins
+> add_ace group.moderator fax allow 			 # allow all commands for FAXES Script moderators
+> add_ace group.moderator fax.cmds deny		         # disallow FAXES Script Perms for moderators
 
-`add_principal identifier.steam:HEX-ID-HERE group.admin`
+> add_principal identifier.steam:HEX-ID-HERE group.admin
 
 Please note if you have another one of my permission scripts like Area of Patrol you should already have them. As they are the same values to work with multiple scripts.
 
