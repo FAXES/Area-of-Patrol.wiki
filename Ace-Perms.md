@@ -1,0 +1,3 @@
+Ace Perms setup has been moved see below link...
+
+http://faxes.zone/docs/aceperms.html
