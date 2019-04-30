@@ -1,3 +1,4 @@
+
 ## 1. General Config & Commands
 | Varible Name | Description | Default Value |
 |--|--|--|
@@ -28,7 +29,7 @@
 |--|--|--|
 | AOPLocation | 0 = Default, 1 = bottom center, 2 = bottom right, 3 = top right, 4 = top center, 5 = top left, 6 = custom setting (x, y) **NOTE! 2 & 3 are not set up and will display as the default!** | `0` |
 | serverPLD | Server-side PLD installed? Only set to *true* if using the default AOPLocation. | `false` |
-| localTime | 0 = off, 1 = client local time, 2 = server side time, 3 = game time | `1` |
+| localTime | 0 = off, 1 = client local time, 2 = game time | `1` |
 | AOPx | The *x* coordinate for custom AOPLocation (Only use if `AOPLocation` is set to 6). | `0.660` |
 | AOPy | The *y* coordinate for custom AOPLocation (Only use if `AOPLocation` is set to 6). | `1.430` |
 
