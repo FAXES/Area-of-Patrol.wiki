@@ -1,6 +1,6 @@
 
 ## 1. General Config & Commands
-| Varible Name | Description | Default Value |
+| Variable Name | Description | Default Value |
 |--|--|--|
 | FaxCurAOP | The default AOP that is used when the script is (re)started. | `"None Set"` |
 | usingPerms | Toggles ACE permission use. For no command permissions set to false. | `true` |
@@ -15,7 +15,7 @@
 
 
 ## 2. Peacetime Settings
-| Varible Name | Description | Default Value |
+| Variable Name | Description | Default Value |
 |--|--|--|
 | peacetime | Enables the peacetime function. | `true` |
 | peacetimeNS | Enables no shooting when peacetime is active. | `true` |
@@ -35,7 +35,7 @@
 
 
 ## 4. Auto AOP Settings
-| Varible Name | Description | Default Value |
+| Variable Name | Description | Default Value |
 |--|--|--|
 | autoChangeAOP | Would you like the AOP to change based on the amount of players? If `true`, see settings below! | `false` |
 | ACAOPUnder5 | AOP Auto-set if there is under 5 players. | `"Paleto Bay"` |
@@ -46,7 +46,7 @@
 
 
 ## 5. AOP Spawn Locations
-| Varible Name | Description | Default Value |
+| Variable Name | Description | Default Value |
 |--|--|--|
 | AOPSpawnsEnabled | Enables AOP based spawn points. See example below. | `false` |
 | AOPSpawns | Table that stores area names and their spawn points | *See below example*|
@@ -73,3 +73,9 @@ AOPSpawns = {
 },
 }
 ```
+
+## 6. Discord Permissions
+| Variable Name | Description | Default Value |
+|--|--|--|
+| usingDiscordPerms | Do you wish to use a Discord role for permissions to change the AOP and Peacetime? Please note you must have discord_perms installed | `false` |
+| discordRoleName | If the above (`usingDiscordPerms`) is set to true, list the role nickname that you wish to use | `""`|
