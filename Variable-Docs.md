@@ -78,4 +78,4 @@ AOPSpawns = {
 | Variable Name | Description | Default Value |
 |--|--|--|
 | usingDiscordPerms | Do you wish to use a Discord role for permissions to change the AOP and Peacetime? Please note you must have discord_perms installed | `false` |
-| discordRoleName | If the above (`usingDiscordPerms`) is set to true, list the role nickname that you wish to use | `"Role"`|
+| discordRoleNames | If the above (`usingDiscordPerms`) is set to true, list the role nickname that you wish to use | `"Role"`|
